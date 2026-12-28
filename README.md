@@ -1,6 +1,8 @@
 # Naresh Kumar Sanda
 
-### I build software end to end — from interfaces and APIs to data platforms, cloud, and AI.
+## Startup Builder Mindset
+
+I build software end to end — from interfaces and APIs to data platforms, cloud, and AI.
 
 **Backend architect · Data-platform builder · AI practitioner**  
 15+ years turning ideas and complex workflows into useful, reliable software.
@@ -9,7 +11,7 @@
 
 ---
 
-## I work across the stack
+## I build across the stack
 
 | Layer | What I build | Tools & experience |
 | --- | --- | --- |
@@ -21,7 +23,7 @@
 
 My edge is connecting these layers: understanding the product need, designing the system, building the pieces, and making them work together in a dependable whole.
 
-## Strengths I bring
+## How I build
 
 - **End-to-end delivery:** Comfortable moving from interface and integration needs through services, data, and deployment.
 - **Systems thinking:** Design for reliability, scale, security, and maintainability—not just the first release.
@@ -29,7 +31,7 @@ My edge is connecting these layers: understanding the product need, designing th
 - **Pragmatic AI integration:** Apply LLMs and agents to real workflows with useful context and clear boundaries.
 - **Product-minded execution:** Focus on outcomes, usability, and foundations that can evolve as needs grow.
 
-## Current interests
+## What I'm exploring
 
 Building AI-assisted data experiences, natural-language analytics, data-pipeline tools, and multi-tenant foundations for data products. I’m especially interested in how thoughtfully designed context and tools can make AI agents genuinely useful in engineering and analytics.
 
@@ -42,7 +44,7 @@ Building AI-assisted data experiences, natural-language analytics, data-pipeline
 - [Spring Boot microservices](https://github.com/naresh-sanda/spring-boot-microservices) — Gateway, configuration server, and Kafka-based services.
 - [Ultimate design patterns](https://github.com/naresh-sanda/ultimate-design-patterns) — Practical examples of classical design patterns.
 
-## Technology
+## Technology toolkit
 
 **Languages & UI:** Java · JavaScript · HTML · CSS  
 **Backend:** Spring Boot · Spring Cloud · Spring Security  

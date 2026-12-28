@@ -2,7 +2,7 @@
 
 ### I build software end to end — from interfaces and APIs to data platforms, cloud, and AI.
 
-**Full-stack engineer · Platform & data builder · AI practitioner**  
+**Backend architect · Data-platform builder · AI practitioner**  
 15+ years turning ideas and complex workflows into useful, reliable software.
 
 📍 Hyderabad, India · 🏢 Anvizent Analytics Inc. · [LinkedIn](https://linkedin.com/in/nareshkumar.sanda) · [Email](mailto:nareshkumarsanda@gmail.com)

@@ -4,7 +4,7 @@
 
 I build software end to end — from interfaces and APIs to data platforms, cloud, and AI.
 
-**Backend architect · Data-platform builder · AI practitioner**  
+**Enterprise systems & data-platform architect · AI practitioner**  
 15+ years turning ideas and complex workflows into useful, reliable software.
 
 📍 Hyderabad, India · 🏢 Anvizent Analytics Inc. · [LinkedIn](https://linkedin.com/in/nareshkumar.sanda) · [Email](mailto:nareshkumarsanda@gmail.com)
@@ -16,7 +16,7 @@ I build software end to end — from interfaces and APIs to data platforms, clou
 | Layer | What I build | Tools & experience |
 | --- | --- | --- |
 | **Product & frontend** | User-facing portals, admin experiences, and UI prototypes | HTML · CSS · JavaScript · React / Material UI projects |
-| **Backend & APIs** | Services, integrations, microservices, and secure APIs | Java · Spring Boot · Spring Cloud · Spring Security |
+| **Enterprise systems & APIs** | Services, integrations, microservices, and secure APIs | Java · Spring Boot · Spring Cloud · Spring Security |
 | **Data & analytics** | Ingestion, transformation, orchestration, and discovery workflows | Apache Spark · Databricks · Delta Lake · SQL |
 | **Cloud & delivery** | Deployable platforms, automation, and operational foundations | AWS · Docker · GitHub Actions · Jenkins |
 | **AI & agents** | LLM-powered data workflows, agent tools, and context systems | LLM integrations · MCP · agent workflows |
@@ -47,7 +47,7 @@ Building AI-assisted data experiences, natural-language analytics, data-pipeline
 ## Technology toolkit
 
 **Languages & UI:** Java · JavaScript · HTML · CSS  
-**Backend:** Spring Boot · Spring Cloud · Spring Security  
+**Enterprise systems:** Spring Boot · Spring Cloud · Spring Security · microservices  
 **Data:** Apache Spark · Databricks · Delta Lake · PostgreSQL · MySQL · MongoDB  
 **Platform:** AWS · Docker · Redis · Amazon S3 · GitHub Actions · Jenkins  
 **AI:** LLM integrations · MCP · agent workflows

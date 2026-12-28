@@ -1,42 +1,55 @@
-# Hi, I'm Naresh Kumar Sanda 👋
+# Naresh Kumar Sanda
 
-**Backend architect and data-platform builder** with 15+ years of experience designing Java systems, data platforms, and AI-enabled tools. I enjoy taking complex workflows and turning them into reliable, scalable products.
+### I build software end to end — from interfaces and APIs to data platforms, cloud, and AI.
+
+**Full-stack engineer · Platform & data builder · AI practitioner**  
+15+ years turning ideas and complex workflows into useful, reliable software.
 
 📍 Hyderabad, India · 🏢 Anvizent Analytics Inc. · [LinkedIn](https://linkedin.com/in/nareshkumar.sanda) · [Email](mailto:nareshkumarsanda@gmail.com)
 
-## My strengths
+---
 
-- **Backend and platform architecture:** Java, Spring Boot, microservices, API design, and maintainable system foundations.
-- **Data engineering:** Pipeline design, Apache Spark, Databricks, and practical analytics workflows.
-- **SaaS and multi-tenancy:** Tenant-aware services, configuration-driven execution, data isolation, and usage metering.
-- **Applied AI for data:** LLM-powered assistants, semantic data discovery, agent workflows, and MCP context and skills.
-- **System design and technical leadership:** Connecting implementation details to reliability, scalability, and product goals.
+## I work across the stack
 
-## What I'm exploring
+| Layer | What I build | Tools & experience |
+| --- | --- | --- |
+| **Product & frontend** | User-facing portals, admin experiences, and UI prototypes | HTML · CSS · JavaScript · React / Material UI projects |
+| **Backend & APIs** | Services, integrations, microservices, and secure APIs | Java · Spring Boot · Spring Cloud · Spring Security |
+| **Data & analytics** | Ingestion, transformation, orchestration, and discovery workflows | Apache Spark · Databricks · Delta Lake · SQL |
+| **Cloud & delivery** | Deployable platforms, automation, and operational foundations | AWS · Docker · GitHub Actions · Jenkins |
+| **AI & agents** | LLM-powered data workflows, agent tools, and context systems | LLM integrations · MCP · agent workflows |
 
-I'm focused on bringing AI and data engineering together: natural-language analytics, data-pipeline assistance, and agent tools that make data workflows easier to understand and operate. I'm also developing reusable foundations for multi-tenant data products.
+My edge is connecting these layers: understanding the product need, designing the system, building the pieces, and making them work together in a dependable whole.
 
-## Selected projects
+## Strengths I bring
 
-| Project | What it does |
-| --- | --- |
-| [KTX — AI data agents](https://github.com/naresh-sanda/ktx-ai-data-agents-mcp-context-skills) | Context, skills, and memory to help AI agents work with data and analytics. |
-| [Dex](https://github.com/naresh-sanda/dex) | Analytics tooling designed for AI agents. |
-| [NLP data-pipeline builder](https://github.com/naresh-sanda/nlp_datapipeline_builder) | Exploring natural-language-driven data pipeline creation. |
-| [ECC](https://github.com/naresh-sanda/ECC) | Agent-harness performance, skills, memory, and security. |
-| [Spring Boot microservices](https://github.com/naresh-sanda/spring-boot-microservices) | Gateway, configuration server, and Kafka-based microservices examples. |
-| [Ultimate design patterns](https://github.com/naresh-sanda/ultimate-design-patterns) | Practical examples of classical design patterns. |
+- **End-to-end delivery:** Comfortable moving from interface and integration needs through services, data, and deployment.
+- **Systems thinking:** Design for reliability, scale, security, and maintainability—not just the first release.
+- **Data-platform engineering:** Turn complex pipelines and analytics workflows into reusable, operable capabilities.
+- **Pragmatic AI integration:** Apply LLMs and agents to real workflows with useful context and clear boundaries.
+- **Product-minded execution:** Focus on outcomes, usability, and foundations that can evolve as needs grow.
 
-## Technologies
+## Current interests
 
-**Backend:** Java · Spring Boot · Spring Cloud · Spring Security  
-**Data:** Apache Spark · Databricks · Delta Lake  
-**Storage:** PostgreSQL · MySQL · MongoDB · Redis · Amazon S3  
-**Cloud & delivery:** AWS · Docker · GitHub Actions · Jenkins  
-**AI:** LLM integrations · agent workflows · MCP
+Building AI-assisted data experiences, natural-language analytics, data-pipeline tools, and multi-tenant foundations for data products. I’m especially interested in how thoughtfully designed context and tools can make AI agents genuinely useful in engineering and analytics.
 
-## A little more
+## Selected work
 
-I care about thoughtful architecture, clear engineering practices, and building systems that can grow without becoming harder to operate. I also enjoy sharing what I've learned about Java, backend engineering, and system design.
+- [KTX — AI data agents](https://github.com/naresh-sanda/ktx-ai-data-agents-mcp-context-skills) — Context, skills, and memory for data and analytics agents.
+- [Dex](https://github.com/naresh-sanda/dex) — Analytics tooling designed for AI agents.
+- [NLP data-pipeline builder](https://github.com/naresh-sanda/nlp_datapipeline_builder) — Exploring natural-language-driven pipeline creation.
+- [ECC](https://github.com/naresh-sanda/ECC) — Agent-harness performance, skills, memory, and security.
+- [Spring Boot microservices](https://github.com/naresh-sanda/spring-boot-microservices) — Gateway, configuration server, and Kafka-based services.
+- [Ultimate design patterns](https://github.com/naresh-sanda/ultimate-design-patterns) — Practical examples of classical design patterns.
 
-**Build reliable foundations. Make data useful. Apply AI with purpose.**
+## Technology
+
+**Languages & UI:** Java · JavaScript · HTML · CSS  
+**Backend:** Spring Boot · Spring Cloud · Spring Security  
+**Data:** Apache Spark · Databricks · Delta Lake · PostgreSQL · MySQL · MongoDB  
+**Platform:** AWS · Docker · Redis · Amazon S3 · GitHub Actions · Jenkins  
+**AI:** LLM integrations · MCP · agent workflows
+
+---
+
+**Product thinking. Full-stack execution. Systems built to grow.**
